@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="margin:0px">
+<table width='100%' border='0' align='center' cellpadding='0' cellspacing='0'>
+
+    <!-- START HEADER/BANNER -->
+    
+            <tbody><tr>
+                <td align='center'>
+                    <table class='col-600' width='600' border='0' align='center' cellpadding='0' cellspacing='0'>
+                        <tbody>
+                            <tr>
+                            <td align='center' valign='top' style="background-position: center; background-size: cover; background-repeat: no-repeat;" background='https://deepakcardoza.com/tiara2023//Website-Assets/Email-Background-final.jpg'>
+                                <table class='col-600' width='600' height='400' border='0' align='center' cellpadding='0' cellspacing='0'>
+    
+                                    <tbody>
+                                        <tr>
+                                            <td align='center' height='20'></td>
+                                        </tr>
+    
+                                    <tr>
+                                        <td align='center' style='line-height: 0px;'>
+                                            <img style='display:block; line-height:0px; font-size:0px; border:0px;' src='https://deepakcardoza.com/tiara2023//Website-Assets/tiaraDesign.png' width='250' height='auto' alt='logo'>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td align='center' height='20'></td>
+                                    </tr>
+                                    <tr>
+                                        <td align='center' style='font-family: serif; font-size:26px; color:#FF4742; line-height:24px; font-weight: bolder; letter-spacing: 2px;'>
+                                            Registration Complete</span>
+                                        </td>
+                                    </tr>    
+                                    <tr>
+                                        <td align='left' height='50'>
+                                           <p style='margin: 30px 0px 10px 50px; color: #fff;font-size: 18px'>
+                                            <b>Hey {{name}},</b></p>
+
+                                            <p style='margin: 30px 0px 10px 50px; color: #fff;font-size: 18px'>Congratulations! You have successfully completed registration for Tiara 2023. Your Registration ID is <br>
+                                            <span style='color: #FF4742';><b>{{receipt_id}}</b>.</span></p>
+                                            
+                                            <p style='margin: 30px 0px 10px 50px; color: #fff;font-size: 18px'>Please find below the list of events you have registered for:<br></p>
+                                            {% for event in events %}
+                                            <ul style="margin: 30px 0px 10px 50px; ">
+                                                <li>
+                                                  <p style='color: #fff;font-size: 18px'>{{event}}</p>
+                                                </li>
+                                            </ul>
+                                            {% endfor %}
+                                        </p>
+                                            <br>
+
+                                            {% if team_members|length > 0 %}
+                                              <p style='margin: 30px 0px 10px 50px; color: #fff;font-size: 18px'>Team members registered with this ticket are:</p>
+                                              <ul style="margin: 30px 0px 10px 50px; ">
+                                                {% for member in team_members %}
+                                                <li>
+                                                <p style='color: #fff;font-size: 18px'>{{member}}</p>
+                                                </li>
+                                                {% endfor %}
+                                                </ul>
+                                            {% endif %}
+                                            
+                                            <p style='margin: 30px 0px 10px 50px; color: #fff;font-size: 18px'>Please find the QR code attached with this mail. We look forward to seeing you there!<br><br></p>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td align='center' height='50'>
+                                            <a style='background: #FF4742;
+                                            border: 1px solid #FF4742;
+                                            border-radius: 6px;
+                                            box-shadow: rgba(0, 0, 0, 0.1) 1px 2px 4px;
+                                            box-sizing: border-box;
+                                            color: #FFFFFF;
+                                            cursor: pointer;
+                                            display: inline-block;
+                                            font-family: nunito,roboto,proxima-nova,proxima nova,sans-serif;
+                                            font-size: 16px;
+                                            font-weight: 800;
+                                            line-height: 16px;
+                                            min-height: 40px;
+                                            outline: 0;
+                                            padding: 12px 14px;
+                                            text-align: center;
+                                            text-rendering: geometricprecision;
+                                            text-transform: none;
+                                            text-decoration: none;
+                                            user-select: none;
+                                            -webkit-user-select: none;
+                                            touch-action: manipulation;
+                                            vertical-align: middle;'
+                                            href='https://tiarasjec.in/'>Download Rulebook</a>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                            <p style='margin: 30px 0px 10px 50px; color: #fff;font-size: 18px'>
+                                            Thanks & Regards,<br>
+                                            Team Tiara<br><br>
+                                            
+                                            For any queries and concerns, feel free to contact us at<br><br>
+                                            
+                                            Email ID: <a style='color: #FF4742;'
+                                            href='mailto:support@tiarasjec.in'>support@tiarasjec.in</a><br><br>
+                                            
+                                            Contact Number:<br><br>
+                                            
+                                            Vivek M - Student Convener<br>
+                                            <a style='color: #FF4742;'
+                                            href='tel:9108776217'>+91 9108776217</a><br><br>
+                                            
+                                            Pragnya Nagure - Student Convener<br>
+                                            <a style='color: #FF4742;'
+                                            href='tel:8660846980'>+91 8660846980</a>
+                                           </p> 
+                                        </td>
+                                        
+                                    </tr>
+                                    <tr>
+                                        <td align='center' height='20'></td>
+                                    </tr>
+                                            </td>
+                                        </tr>
+                                    </tbody></table>
+                                </tbody></table>
+                            </td>
+                        </tr>
+                        
+                    </tbody></table>
+                </td>
+            </tr>
+
+</body>
+</html>
